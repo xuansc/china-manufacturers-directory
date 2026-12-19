@@ -1,13 +1,13 @@
 # 中国优质制造企业名录
 
-按产品找中国制造商。点企业名称核对公司主体，点产品名称查看厂商发布的资料。需要按行业筛选或整理询价清单，可以下载 [CSV 表格](https://raw.githubusercontent.com/xuansc/china-manufacturers-directory/main/manufacturers.csv)。
+点击企业名称，了解公司沿革、制造基地、业务规模和采购注意事项。点击产品名称，直接查看厂商资料。需要按行业筛选或整理询价清单，可以下载 [CSV 表格](https://raw.githubusercontent.com/xuansc/china-manufacturers-directory/main/manufacturers.csv)。
 
 | 行业 | 企业 | 代表产品 | 询价前先确认 |
 |---|---|---|---|
-| 工业自动化 | [深圳市汇川技术股份有限公司](https://www.inovance.com/aboutus) | [IS620 系列伺服驱动器](https://www.inovance.com/product/details?productId=271) | 现有电机和控制器的型号是什么？需要哪种通信协议？ |
-| 工程机械 | [三一重工股份有限公司](https://star.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=600031) | [SY215E 电动挖掘机](https://www.sany.com.cn/news/59858.html) | 项目在哪个地区？现场如何补能？当地能否提供配件和维修服务？ |
-| 光伏组件 | [隆基绿能科技股份有限公司](https://www.longi.com/cn/about-longi/) | [Hi-MO X10 系列组件](https://www.longi.com/cn/products/modules-series/hi-mo-x10/) | 屋顶可用面积和承重条件如何？报价对应哪个具体型号和哪一版规格书？ |
-| 电池储能 | [宁德时代新能源科技股份有限公司](https://www.catl.com/about/profile/) | [工商业储能系统](https://www.catl.com/ess/) | 项目用来削峰填谷还是应急备电？所需功率和持续供电时间分别是多少？ |
+| 工业自动化 | [深圳市汇川技术股份有限公司](companies/inovance.md) | [IS620 系列伺服驱动器](https://www.inovance.com/product/details?productId=271) | 现有电机和控制器的型号是什么？需要哪种通信协议？ |
+| 工程机械 | [三一重工股份有限公司](companies/sany.md) | [SY215E 电动挖掘机](https://www.sany.com.cn/news/59858.html) | 项目在哪个地区？现场如何补能？当地能否提供配件和维修服务？ |
+| 光伏组件 | [隆基绿能科技股份有限公司](companies/longi.md) | [Hi-MO X10 系列组件](https://www.longi.com/cn/products/modules-series/hi-mo-x10/) | 屋顶可用面积和承重条件如何？报价对应哪个具体型号和哪一版规格书？ |
+| 电池储能 | [宁德时代新能源科技股份有限公司](companies/catl.md) | [工商业储能系统](https://www.catl.com/ess/) | 项目用来削峰填谷还是应急备电？所需功率和持续供电时间分别是多少？ |
 
 ## 收录标准
 
